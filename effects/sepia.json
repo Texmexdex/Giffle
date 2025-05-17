@@ -1,0 +1,17 @@
+{
+    "name": "Sepia Tone",
+    "module": "effects_color",
+    "function": "apply_sepia",
+    "description": "Applies a vintage sepia effect.",
+    "parameters": [
+        {
+            "name": "intensity",
+            "label": "Intensity (0-255)",
+            "type": "int",
+            "default": 30,
+            "min": 0,
+            "max": 255,
+            "step": 1
+        }
+    ]
+}

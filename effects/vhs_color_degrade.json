@@ -1,0 +1,35 @@
+{
+    "name": "VHS Color Degrade",
+    "module": "effects_video",
+    "function": "apply_vhs_color_degrade_cv",
+    "description": "Simulates VHS color shifting (e.g., slight red push/cyan shift) and desaturation.",
+    "parameters": [
+        {
+            "name": "saturation_factor",
+            "label": "Saturation (0-1)",
+            "type": "float",
+            "default": 0.85,
+            "min": 0.0,
+            "max": 1.0,
+            "step": 0.05
+        },
+        {
+            "name": "red_blue_shift",
+            "label": "Red/Blue Shift (-50 to 50)",
+            "type": "int",
+            "default": 5,
+            "min": -50,
+            "max": 50,
+            "step": 1
+        },
+        {
+            "name": "green_shift",
+            "label": "Green Shift (-30 to 30)",
+            "type": "int",
+            "default": -3,
+            "min": -30,
+            "max": 30,
+            "step": 1
+        }
+    ]
+}

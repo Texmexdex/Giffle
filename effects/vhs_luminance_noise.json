@@ -1,0 +1,17 @@
+{
+    "name": "VHS Luminance Noise",
+    "module": "effects_video",
+    "function": "apply_vhs_luminance_noise_cv",
+    "description": "Adds subtle luminance noise (grain).",
+    "parameters": [
+        {
+            "name": "noise_amount",
+            "label": "Noise Amount (0-50)",
+            "type": "int",
+            "default": 15,
+            "min": 0,
+            "max": 50,
+            "step": 1
+        }
+    ]
+}

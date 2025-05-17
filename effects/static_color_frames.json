@@ -1,0 +1,15 @@
+{
+    "name": "Static Color Frames (Gen)",
+    "module": "effects_generative",
+    "function": "generate_static_color_frames",
+    "description": "Generates a sequence of static color frames. Replaces current frame list.",
+    "generative": true,
+    "parameters": [
+        {"name": "num_frames", "label": "Number of Frames", "type": "int", "default": 20, "min": 1, "max": 200, "step": 1},
+        {"name": "width", "label": "Width (px)", "type": "int", "default": 320, "min": 50, "max": 1920, "step": 10},
+        {"name": "height", "label": "Height (px)", "type": "int", "default": 240, "min": 50, "max": 1080, "step": 10},
+        {"name": "color_r", "label": "Red (0-255)", "type": "int", "default": 128, "min": 0, "max": 255, "step": 1},
+        {"name": "color_g", "label": "Green (0-255)", "type": "int", "default": 128, "min": 0, "max": 255, "step": 1},
+        {"name": "color_b", "label": "Blue (0-255)", "type": "int", "default": 128, "min": 0, "max": 255, "step": 1}
+    ]
+}

@@ -1,0 +1,26 @@
+{
+    "name": "VHS Scanlines (OpenCV)",
+    "module": "effects_video",
+    "function": "apply_vhs_scanlines_cv",
+    "description": "Adds simple horizontal scanlines using OpenCV.",
+    "parameters": [
+        {
+            "name": "line_gap",
+            "label": "Line Gap (px)",
+            "type": "int",
+            "default": 4,
+            "min": 2,
+            "max": 10,
+            "step": 1
+        },
+        {
+            "name": "line_alpha",
+            "label": "Line Alpha (0-1)",
+            "type": "float",
+            "default": 0.3,
+            "min": 0.05,
+            "max": 1.0,
+            "step": 0.05
+        }
+    ]
+}

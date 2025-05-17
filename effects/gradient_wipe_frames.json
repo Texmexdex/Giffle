@@ -1,0 +1,19 @@
+{
+    "name": "Gradient Wipe (Gen)",
+    "module": "effects_generative",
+    "function": "generate_gradient_wipe_frames",
+    "description": "Generates frames showing a gradient wipe between two colors. Replaces current frame list.",
+    "generative": true,
+    "parameters": [
+        {"name": "num_frames", "label": "Number of Frames", "type": "int", "default": 30, "min": 5, "max": 200, "step": 1},
+        {"name": "width", "label": "Width (px)", "type": "int", "default": 320, "min": 50, "max": 1920, "step": 10},
+        {"name": "height", "label": "Height (px)", "type": "int", "default": 240, "min": 50, "max": 1080, "step": 10},
+        {"name": "start_r", "label": "Start R", "type": "int", "default": 255, "min": 0, "max": 255, "step": 1},
+        {"name": "start_g", "label": "Start G", "type": "int", "default": 0, "min": 0, "max": 255, "step": 1},
+        {"name": "start_b", "label": "Start B", "type": "int", "default": 0, "min": 0, "max": 255, "step": 1},
+        {"name": "end_r", "label": "End R", "type": "int", "default": 0, "min": 0, "max": 255, "step": 1},
+        {"name": "end_g", "label": "End G", "type": "int", "default": 0, "min": 0, "max": 255, "step": 1},
+        {"name": "end_b", "label": "End B", "type": "int", "default": 255, "min": 0, "max": 255, "step": 1},
+        {"name": "direction", "label": "Direction (H/V)", "type": "string_options", "options": ["Horizontal", "Vertical"], "default": "Horizontal"}
+    ]
+}

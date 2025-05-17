@@ -1,0 +1,17 @@
+{
+    "name": "VHS Soften",
+    "module": "effects_video",
+    "function": "apply_vhs_soften_cv",
+    "description": "Applies a slight blur to mimic VHS softness.",
+    "parameters": [
+        {
+            "name": "kernel_size",
+            "label": "Blur Kernel (odd, 1-7)",
+            "type": "int",
+            "default": 3,
+            "min": 1,
+            "max": 7,
+            "step": 2 
+        }
+    ]
+}
