@@ -462,7 +462,9 @@ class FrameAssemblerApp:
                 temp_thumb = self.original_thumbnail_pil.copy(); temp_thumb.thumbnail(THUMBNAIL_SIZE, Image.Resampling.LANCZOS)
                 self.current_thumbnail_photo = ImageTk.PhotoImage(temp_thumb)
                 self.thumbnail_label.configure(image=self.current_thumbnail_photo, text=""); self.thumbnail_label.image = self.current_thumbnail_photo
-             except: pass
+             except Exception as e:
+                print(f"Error: could not redraw the original thumbnail, preview left blank: {e}", file=sys.stderr)
+                self.status_var.set(f"Thumbnail preview failed: {e}")
 
     def browse_output(self):
         filename = filedialog.asksaveasfilename(defaultextension=".gif", filetypes=(("GIF files", "*.gif"), ("All files", "*.*")), initialfile=self.output_name_entry.get() or "animation.gif", parent=self.root)
